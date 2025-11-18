@@ -1,1 +1,1 @@
-# aichatbot-security-audit
+# ai-chatbot-security-audit
